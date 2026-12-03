@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nelufar Khan – Marketing Portfolio</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fffaf9;--card:#ffffff;--ink:#392b36;--mute:#70626b;--pink:#e7cdd7;--pink2:#f8e6ec;--teal:#699794;--teal2:#e8f2f0;--tealD:#4f7f7c;--rose:#c27b94}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241e27;--card:#2f2833;--ink:#f4eaf0;--mute:#b9aabd;--pink:#6b3f4d;--pink2:#3a2b33;--teal:#3f8f88;--teal2:#26383a;--tealD:#9ddcd5;--rose:#e3a1b8}}
+:root[data-theme="dark"]{--bg:#241e27;--card:#2f2833;--ink:#f4eaf0;--mute:#b9aabd;--pink:#6b3f4d;--pink2:#3a2b33;--teal:#3f8f88;--teal2:#26383a;--tealD:#9ddcd5;--rose:#e3a1b8}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Aptos,"Segoe UI",system-ui,Helvetica,Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:44px 0}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0 0 10px;line-height:1.2}
+h2{font-size:1.7rem}
+h2::after{content:"";display:block;width:54px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--pink),var(--teal));margin-top:8px}
+p{margin:0 0 12px}.mute{color:var(--mute)}
+.hero{background:linear-gradient(135deg,var(--pink2),var(--teal2));padding:56px 0 48px}
+.hero .wrap{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.photo{width:170px;height:170px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--teal));display:grid;place-items:center;font:700 3rem Georgia,serif;color:#fff;border:6px solid var(--card);flex:none;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:2.5rem}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--pink);border-radius:999px;padding:3px 13px;margin:4px 6px 0 0;font-size:.85rem}
+.btn{display:inline-block;margin:14px 10px 0 0;padding:10px 20px;border-radius:999px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--pink2);box-shadow:0 4px 14px rgba(200,140,160,.12)}
+.card h3{font-size:1.1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0}
+.stat{background:var(--teal2);border-radius:16px;padding:16px;text-align:center}
+.stat b{display:block;font:700 1.7rem Georgia,serif;color:var(--tealD)}
+.feature{background:var(--card);border-radius:22px;padding:26px;border:2px solid var(--pink)}
+ol.steps{padding-left:20px;margin:8px 0}ol.steps li{margin-bottom:6px}
+.tl{border-left:3px solid var(--teal);padding-left:18px;margin-top:18px}
+.tl div{margin-bottom:18px;position:relative}
+.tl div::before{content:"";position:absolute;left:-26px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--pink)}
+.tl b{display:block}
+.pill{display:inline-block;background:var(--pink2);border-radius:12px;padding:6px 12px;margin:4px 6px 0 0;font-size:.9rem}
+.fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:20px}.fit .card h3{color:var(--tealD)}.fit .card .ev{font-size:.92rem;color:var(--mute)}.kicker{font-size:.78rem;letter-spacing:.18em;color:var(--rose);font-weight:700;margin:0 0 6px}.card ul{margin:6px 0 0;padding-left:18px}.card li{margin-bottom:4px;font-size:.95rem}.note{font-size:.88rem;color:var(--mute);font-style:italic;margin-top:12px}.chip{display:inline-block;background:var(--teal2);color:var(--tealD);border-radius:10px;padding:2px 10px;font-size:.78rem;font-weight:600;margin-bottom:8px}.grow{border-style:dashed}.tl ul{margin:6px 0 0;padding-left:18px}.tl li{margin-bottom:3px;font-size:.95rem}nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--pink);padding:8px 0}
+nav.top .wrap{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav.top a{color:var(--ink);text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:999px}
+nav.top a:hover,nav.top a.on{background:var(--pink2);color:var(--tealD)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+section{scroll-margin-top:56px}
+#up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:42px;height:42px;border-radius:50%;border:0;background:var(--teal);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:.2s}
+#up.show{opacity:1;pointer-events:auto}
+@media print{nav.top,#up,body::before{display:none!important}}
+footer{text-align:center;padding:30px 20px;color:var(--mute)}
+.table{overflow-x:auto}
+</style></head><body>
+
+<header class="hero"><div class="wrap">
+<div class="photo" id="photo"><img alt="Nelufar Khan" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCAFoAWgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6pooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACio7i5htYzLPIsaDqWOK4/X/i14X8PAm71BAR/CvJNAHaUV4HrP7U1jDI0ek6ZJcY6O7YFcXqX7SHi2/DGCCG1B+6U7UrjsfV5YDqRSedHnG9c+ma+Lbj4w+NLo5l1mRD7cVFD8V/EFtIZJNRuZdw5BlNAWPtjeo/iH50oIPQ18e2Pxz1OJ9rmUpxnzWLD8K9J8L/ABztplTzNyE/eCvkD8DzRcLHvORRXMeHvGmn+IoT5MqbhwRnkGuiWdCm7cCMc+1MRLRQCCAR3ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKwfFfjLS/CWnyXl/cpGqDOCeT7AUAbNxdQWsbSTypGijJLHGBXlnj/AOP+g+FoXi0+UX150VEPA9ya8R+JXxy1bxfO9rprPZWHIIU/NJ9TXlspMzF5HJ9am5fL3PQPFXxu8VeKJMG6a3j/ALkXArh57p7mQyXEryyMcnJyTVVpCBtX5V9+9MV1B4z9aBl6NhGRwAfTrU6nzmxuIX0zVBZCeMjH0q7bFS2Pm/HiqRLLUcMa8Fd317USQ3EmNqqg7ELVq2IUErJGD9NxFNuAxXLzvt7ZYL+gqrCuZsttImd04z14FQxzS27h0kQsD9KfP5YY/ui3pljVZp8Agwxj8DUtBc73wn8Qru0kVJpVSRcAOeMjGMGvoDwr8TrOWwtIJZRKX+RjnOMDqTXx4JlYjcjL9DkVt6ZqV1bW7/Z7qVY/4gp+7/8AWqdh7n3LpPiSw1BI447hFcfw55xW0kiSruRgw6ZFfDOlePNWspRdW9+VkAAXJ647V638Ofj1Mzra62VDM33i20Ee3vTuKx9G0VR03U7fULdJ4ZdyOMg+tXqYgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK4T4p/Em08B6Q8pkVrlgdkYPJPYUMEhfiX8TdP8AA2nSbpkN0VO1M8j8K+Q/GPjjVvGV+9zqFw7R5JSLPCiqfijxNqHirVZdS1KdpHkYsATwo9BWL5gB3Hn0qG7miVhxbAOflHpUbTEgKihQO9Rs5Ztzn8KaZN3HQUAPByeSTSNIMYFQs7dBwKkGwAAgA4/OmIljkbjGSR04qzDl3/eMT+PFUtxHfp6Gpod78qCR/simhM1re2knG0zlB2VKsi0hgPRWYd35zVGKS9lXy4IxH6dz+NTfYrrAFxfRJ3xnFVcVgnW9n4SEIo6HAWqD2t4hy0OSe+4VbL+SfmaOXH/TQ81BLcxt8rQSxn+8rE0AVS0oIVotvuKvWJk3uYdpbGHHqKqhHaTCTuQP4SOau2m0EsQyzA8Ef1qGUkVNStgjDZujPVlHY1HZSyvhRKp2/wB6tqe3FzC7FQJD2J61zhjRH+fgHj5T0oi7hJWPZPhX8XNQ0DVFsrqYvZPgFHOQo9RX1N4d1yDWLQSRup54wc8dq+ArV20+RZCDKmc4zzj617j8JviE2hSpJLdF7CThkfkx+mfSjYW59SUVT0vUoNUs47q3cPHINykdxVyqJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKgvryOwtZLiVgqoCcmgDK8X+KrLwno1xqF3MqCNSRnua+JPHfjW+8Y6zPfXkrGHeTFGTworrvjZ8T5vGOqtp1pKRp9s5BweJG9a8oklVid2Tjp9azbuaJWQF2Yk9h0zUZJznOT3PpSc9SeB+lMDb+cfKOg9aYxzHP3fzNNGd2AMk0MB1Y/hSZY4C8D26mgQFgD6v7UAMxP8I9aXCr2y3ZRShcnMhzjoo6UxEsBiQ5w0hHX0FXoGlkO7IjX8qopI2MIMA+gyTV2CzuZsIqEZ6knJovYaVyctbxDe07E46A4zSfbIJQfLtI2bGN0hJIrRsvCzl0Owkk9+Sa6Kx8IwIys2Gc/e4+7WUq6RtDDyZxZubmT5lhCDGCFXrUkds82CCwOOjCvSrfwrbhtxjJzwABVmXwhHjMcYGB1rF4k2WFZ5h9mK/K8e84++Ooq9p9u6ugKrzkBs8tXayeEyisduWHYjGKrp4ZkKkBVHO5cCn7ZMn2DRy97atLCkiRthCwY+lc6JY4523KcZ6V6VrNgtnbPar85HzMAOAP8a89u7cRTbwSQeox0rWlK5jUjYYkULyjLGNTyQDWxoUskV3twUAGOeki+hFc9LAJmPlsUYdSO1dJp1xHJaRWN7+5uMZt7lT8p9jWzMUe8/Az4hMt3J4dupD5YG6HcemOor35SGAI6Gvhaz1a702/ttSgURXdowLqp+8P/AK9fYPw+8TweJtBtryGQP5kYJAOdrdxSi+gSXU6iiiiqJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArw79oX4iHSNMbSLSbE1wCgCn8ya9a8Va/beHdGub64kWNY0JyTXwx408Sz+J9dutTmdirufLUnO1c1Mn0Lgupz9xIWJUEljyTVYdv7q/rS7zISF/OhyMbR90VJQxm804/hH605Rz6n+VITj5U/P0pobHyqD/jTAcRj5iRj1NCEY3ZwPU9TTGGPvfMewHakxzluT6elAiRWGCEBGfzNSxW5fgnA9BTYYmc5H6Vu6dYMxUKmT70nKw4xbG6dpkjnd8gVR+ddLp9iEQYwBnPuaLS0UMqhd7YxjsK6rSdMXAJj3dgx7fSuWpVOylRGaZYNKjsMqDxnFblvpojjVVXLHjAFaFjahMHA+XuRWpbWqbt+05Pc1xylc7oRsULexMYBVefU9quR227HTHc461pR264HHHpUwthjoPfFZmtjJNhGx6Y5zmopNMjB3BdoA6gZxW2IcduB605owFztoTaJcUzhtW0E3MDogfbjsMZ/GvOde8KXVuGmiBKryc81748CngrnNZt/ocN3G42qT6EVvTrOLOepQTR82zyoMwzDYehIXqK09JtJ4LXfJEl5YM4BHVkPsa7PxZ4DkjczxJ3PIHSuJtnm06Z7UMYgTho2PyufX2NehCopI82pScGJquFYG2kZnjBKk8Hb/dNetfs4+Oha6g2iXMhRJG3R56AntXkWuQsZFkkJjmIzkn5XFReGdXm8P6/a3iNhRICfpmrM/I/QZDuXNLWN4S1ca3oNneggmWJWJHrWzWhmFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFI7rGjOxAVRkk9qWuV+IviWDw74euZXdQxQ9egGO9AI8P8A2j/iD9sePw5Zzfu8iW4x3H8Ir51vZyRhcAdq3PEGrS6rf3eoXDl3ncklutc5nzZSzc7KzWupq9FYeg8uPH503BOPelwSeenenAHBxwO7UCGEjoDhR37k0qcdgKa7gHC/gfSmg46nH8zTAkPXC/jT4og7bVBYmo4o2lOBwBW3punPJgRoTnjNTKSRUIOTJ9M08nC7Qz9MeldXp2ls48tF57nt+dT6F4YlUBpF2jvnqK7Sy0uJEACgBf1rgqVux6NKjbcydM0RU5YYHf3rora2CKuOFx27VLFAp+XGB0+tXFtieOmT2rnc2zqjBIkhhB2qMY6mtSCLgdsVXtotxAHWtaCLCgn8aErlbDI4Mrnng1KEPYAfWrUC7l4HHtTnhyeOBV8pPMVjEG7cUvkBjt7YqcKCOeDThHUOI7lU24yOen605LYA/d6e1WVhLdvpU8VuAOeBnk1NgbMbVNHjv7NkKA98n1rxrxv4TRGkuViKovbHNfQwgQodvAHOPWuR8ZaKtzEyx4Cken863pzcWctWCkrHzRczTvbJayThwpJjEgzn2zWQ5JjOFO6M/d9PpXU+KdMazuZoNu3aSyGuXW4HmMQBv6HPcV6Sd1c81qzsfWX7NvjBdY8Lrp0smZrYZGTyV6f4V7TXxz+z14hOh+L47Z5MRTNsCHoQ3H+FfYq42jHStEzOS1FooopkhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAIzBVJPavmP9pHxiZLtdEt5s95gPzx/KvoXxXrMeh6NPdyMAQpxmvhfxhrsmv+IL3UZGLeZIdufTPFRN9C4Lqc5qNwEXB7DJqrbAmMbjjuTUV/IGfBOTmn237zBOcDtTtZBe7LHAGTwgpu5pMYBC9hTnXfhpDhR0UVFLLng8Dsq0hissacbufzNLDEGbABJ9+tNgiklYKBjPHvXbeFvCDTuskynnmoqTUFqaU6bm9CnoXhuS8KllIB6AV6Ro3hq3slVmjBcdM9q0NL0iG1VVRQNvfFa8duOvpXmVarkz1aVJRRGluhXGOB2qdFCgIop8duZGwOF/nV6GzzyRyKxNiKJMAHA4q2ih8ZGMU9bXAyQKsQ2+cZPNOwx9uu38K0bZcEk+nSooYQCDViKI78nP8AhWkSWWFByCoxxTt4UdOfrTwpHfPpUUiZkGFb61qZi5QnnikRhtPuaGTn0pvAXt+FRIpEyNjp271ZgkG455qhvwOtSROVI4zms2Nq5qfKBj16j0rG1rayFPvcdau/acDFZV5ISeQMD9aXMSoHjPxH0wbc5w3POK8dlVllZcfPnBPrX0F4+si9s7YyCCQa8D1PMVyx7ocGvRw0rxsediYWka3hTU30/WrG5UkbZFzjqMHNffWj3QvNNt51OVkjV1J9CM1+eNlKY3D4xtIYV9zfCPVxrHgbS5t5LJH5bZ6/Lx/hXTHexyzWlztKKKKszCiiigAooooAKKKKACiiigAooooAKKKKACiiigAoJCgk8AUVDdypDbyPIQEVSzE9gKAPD/2i/GK6dpn9nxyETXI2hQfur3P4/wBK+WblhsHuN1dz8XvFM3ifxfOzEmJHKp7DNefXswDEjt2+lZ7s22RjzHzJSSeM4q9bMkagAF3PQelZxLFsmrEEoTrnJ/M1bM0WpJmJIJ3H07Co4/mfaPmJ6mo23SZPCr6Ct/wnop1S9RSv7tTk1Mnyq5UYuTsjf8HeGmupFnlXKZ716lZWUcESoqhQBUGk6UljbIiKBgdhWxDGioWkO1V7mvKqTc3c9enBQVghQAZ6DuTT5r+0s0zPMij3NZ08l1qG6O1HlRZxv9fpUa+D4ZsNcTvI3f5ulJRXUvmfQnfxtpkAZYmMp7YHWqE3xJCsUSHbjua0D4QsSu0AN2yetVL34fWU6l0j2OB681rHkM5c5f0bx1b3UgjncA9z2rrbDUrW6wVdR7E14prvhHUdJAntQ7oefpVPTPGGq6W25XYlTyjL2rVUoy2MfbTjufScMJbBx8vY1OIiOMjmvJ/DHxaSYLFdowyB8w7fhXoOmeIrTU4llimQg9MGs5U+U2hV5jcjiDAjI60OoUbT1NV47wbfvKM+lOa4V8Yz/jUXRtysHGB7iqzn5xxVktkDgmmbRu6GoY0R7eOnWmGM5ypNWliL9aspaDHHHHNQ0O9igflXn06VRn+cg55Fat3blQOPyrOkXBIzzUDOV8YWnn6ZJjtzXzd4ij8jUJMjvk/SvqjWIBJazJ6r3r5i8ax+XrMkeMdRXZhJa2ODFrS5lWxKgDqGXFfX/wCzVqK3fg37Puy0Lbj+PX+VfH0JxCrd85r6k/ZWujJot3GSBsfbjucnOa71uefLY9+ooorQzCiiigAooooAKKKKACiiigAooooAKKKKACiiigArgvjJ4mj8PeD7vdIY2nXylI689cfhXdu21c18vftN+J5bjU001HzBAMEBv4j1/Spk9Coq7PC7m6ee6mnY5zk5Pqaht0jNw3nD5VAH40icQrn+L5jToY2dJJOoOcVm9EbxV2XfEehQJpsd7bqoDD7w71yKI0b4bIrotavLpNKisMnyy28e3tXPI7gEZz9aqle2pFa3NoWlK7wCSSegr1nwBo4trNZnXDPyPpXlunQPPIsax72P3R716T4Q8StZsba/ikj8lQC204X6+lY4i7jZGuGspXZ6dAuFzjtSuqn/AFiggdqhtrpbqMPGcgjI96xvEHiO20SEPcudzHCKOrGvOSbdkendWuzc+0pFwMAegpn9pqG5PSuIl1XWNQjje3QW0bZJMvXHaqIu9VZjF9uSRs84U4H41aot9Q9ql0PSRq8StgPzUqawrYG4YPvXnUQu7eRZLieKVM8qGKkj61ckjmupS2nfbIoz6kSAflzWioPdMl1l1R20l+rAoSHQ/wAJrmNZ0SyvnMiRrG/fHesyW51O1zGXinI5wpwabb68Jz5cgMco4KtwaXLKOo/dkZd5oEtjIGh3EL0+ldB4e1OfTiFBwAfu09LgMMNzn1qazsovM3gYOc+1V7W6szP2PK7o77T9ZMqRk/dKg5963IbhpADXGaWrCQLjKL0x0rpreQqoxWMjpg20bUcvHXGKfHKMncc81lrcFO9BvOuTSG0bKyjOe1Wba6VeTyDXNNq0MbBWlUfU1LDrlmCMzoG9zRytkOSR01wRcKwTtWLdQ7W44NOj1+xK7GmAJ561NLfWc4/1o3nsamUGKMlsZdzFvRt3pivmf4nweT4juFUfxV9P3EYGfTrmvmv4vMF8VzIOm0ZrbCfGYYv4DiIziEAnkE19KfsrzNGlwgB2SBsH1ZSP6GvmiclEU993Xsa+hf2X9QZr0WwbbGsjnH+8n/1q9PqeW9j6kGMcUUi/dH0paszCiiigAooooAKKKKACiiigAooooAKKKKACiiigCtqV1HY2U11K22OJC7H2AzXwr8UNeOt+IricsSZGLspPQk8D8sV9W/GzxING8JTRBiDcnyzg4O0cmvii8ma+v5bhv+WkhP61EnqaQWg2U7FwPYVt6dZKbe2D4xIc/SsJyGz7c11unwRrbByMjywqjPoOayqaI6KSuzI8U2TGQBF+VAMHtXOCBfvEV0mpXUki+WSfTNZy2/yYCjr1opuysTVjd3NnwDpP27V1kZcpF8xFeq33heDUGSUMYWyvmFQP3gByAa5v4a6WIbaScj75AFekCH92MVw16j57o9DD0l7OzOCvLXxXpCXaadJbXFvM27DL8y/Q9qpWFi/ia6j1S6tXja0TySjtuDyAnLD+VdX4q1EaXpUkqqWdiI0UdyTirNnZpp+nwW6pyFBY+rHk0lVlylKlHmOYvVkVW+Qk4rkb3UL/AM3yoIyrE4zjivRb+LcCAtYsmihzvH3+taU5Jbk1YuWiOM1rStU06OCS5nLvLzgHgCn6VdXVr5kaXUqzhdyBGx83v7YrpNctLi8tIrZ3QSRn5WPTHpWVYeFrt7ob4AvmcGbdwB611wmmeZWpzi9DXsr68ntVuNStxcRM21pQPmQipNQ0rzQL+BxOpAwh4ZR7Hv8AjXoegaFp2l6CLBbm3uGIJckjqfSuSvdNOiXbZJNnKcj0BqJpbo1oSlszKs5WdGRgRIgyVI5Aq9p05aVQDkCrG1+JYsA7dm/GTj0qlZSwRaibZx5MwAIVjxIPVf8ACuWUb3aPQjK1lI9A0pd8a/Ia2BGygFRxVHw/CZYlIroZrcRrjHasEbtWMaaTy1JOawNU1trdXVG5FaWuXi2sTFjiuBvtU82RjxjPU1cSJditqutXA3MjNn+8RzXPyapfSNuVZxzkluhrVe/hZvmdetWbW4tC4y6Zz0NdEZ26HPKlzdTKt/EWpQKTIJmx0wTxW/pXiO53iV55FycBW5BFadjb2kjAtGjV01po2nXahTGgHsMUpVk+hKw7XUn8Oa8+oRtBPIHOC0Z6ZA6ivn34o6gt54t1ARkFY5Nn4gYNe5a5pJ0YLqNvkRwAtgHsK+Y9WvGub64ndiXkmZ2PuTmrw0U5OSMsTJqKiyKV90aKDwea98/Zgk8vWZQwBVQrD6kFf618+g7o9uOQ3Fe9/s0B/wC2523gqyou3vw6mu1nCup9dgYGKKB0oqiAooooAKKKKACiiigAooooAKKKKACiiigApGPBpaq39wILSaTOMKeaAPm/9pLXwZFslnOIRtCg8ktyT9Mfzr57iG3HsuT9a734x61/a/iWVVYsqsSCT2zxXAk4VyDj/wDXWW5slZER+8ATgHNdzZQj+y7ZQMkJk/jXEOuJQCRxj9a7bTXeS02bwskeFA9R2NZ1tkdGH3ZQk04kkkcscAVBd2Yg2px/9et6+hezeJplwDjpVLUFE13GirgFgB9KyUtTWcTv/B1uLbSrdQOozXWA/Jiud0QbIIkAwAoFdAHAUd64Zu7O6C0SOW8SN52v6LYAAo0jSyAjsozW/MZJz+6TiqSGC68Yx28sWZorRpA2PugkCunWFQoVQBTk9EhxW5y02n3srE4AHpUDaRdY3EE12Bt1I5FONmAOmTQpA4nCTafKFxNbkr3yKrtbRq4CLInHQHivRUtxwGjJz7dKc+nwPz5SZA7itVIhrueeWLSW8hAVWRuuRWnOltfJ5UtueR/exW/PoUMjZVQufSqZ0CdCfLkwvqepp87JcEzn2zbhrVR+7Bynt7VneIdOSXTWn3eVPbfvY5R1XFbl1aXEU53qGx3Fc74tvJRpT2aACW5PlqD2Hc1UXdmco2R6Z4FulvdKs7lfmEsQbPvXWzRBoHc9B615H4b8YX3h6xtoP7ElmtYIAu6H5iSB6e9djpvxN0PWbJ4JJHsbnjMdwNvP41hKDtodHMtEzk/GeoPJcGCIFznGB61xl9bmAA3suzP8AOK7DV5VsHurwhWZBlSegz3rh4INV125kvLaJQobHnXHQD2rajG5jVnYq/8ACSaRYSrD5Yc55IHNbCeK/C93cfZ7y1lhbpllwc+9coXksrm5R7a2aTJRyYwxznqM9Kv2aw6xqFrbeRiaR8GQoCee9djgrHB9YdzuZtISK2F74f1FL+MLueAHLKK0fDmvi5wrZVuhHoaxbjQW8K3EVxFciGMqAxiyNx96p2F0Tqkl8UMUTckr8yEjvkdK46lLsd9OsnozsfiXrcWneCbqV2yz4jXHU5r5ekk8zc3q2c16z8YfEkWp6PpVnYuZoizSyuo4UjgA/ma8jXJyp7114WHLDU8/Fz5p2RLEfmAr339mh5F8UxQjbsYEt69P/wBVeCQKDKMc19Efs22qyeIYrjbwoCZ98H/Ct3uYLY+rF+6KWo7dt0QPTOakqjMKKKKACiiigAooooAKKKKACiiigAooooADXKfEXVY9K8N3UrsR8pAA6k11Z4rw/wDaD8Rpaac8G44QFAB3dv8AAZpSdkOKuz5h8Q3v2zV5ZB825+orM42sp64p0koafcexzmojlZjns1Zo2Y5l3yNj+8B+Vdno8Bv7ePa3zKRkj0FcaG+bPqa7/wCHaRzwMgwZFbpUVvhua0L3sb2qrb3mmxxuh8xB1A6VyzhptVhRRhUCgV313p4jtygA3fxGuO06LzNfcdVU4zXFCW53Tjsd3pXEaAdQK27RNzDNZWnR7Fzj0rXtXG8GueR1RKm2GPxjFIQBLNZsgPrgg10AXA965rxDalLrT9ZUlTYy5fHdDwa6OIecyur5QjcCOhFN7DSLEMBkOT0q/FbDAxUMK+3FaFuuOOaEhsEtAy4PH0pn9mZb7vBq7EoODng81JLKiLgnB7VoombdjMktUiXoOKyr6TaDyAK07uddpOQRmvNPH3iia2I03TzvuJh8xX+AVSjd2QnJRV2P1nxLZ2twbcOJZ8EkKeEHqT2rndLsG8S6z/aLBjbqNkanoBnrWFbae2rXv9m225sENc3HZj6D2r1fQtLisbWOCNQAuBVTtBWRlTvN3Zt6BZpDGq7QcCn+JfD2n39iHubGGQZ+9t5/OtDT4NuMADFaOqQg6ZtAGcGudtnU7HgPjLSH07V7XTrO/nmh1DaBDK24xgHGM+n+FdPPA+m2KQRKphVduAKzNOtD4h+LabmJSzgJAI4yB/iTXa6xossBb5CUroU7JJnJyXbscBdWmm3u5prIJNjHmRn71aXhSy0bS5GuGid5843uOg9qsz6FJI5e34P900yGzu7SQLJAceoFX7VpEPDxbuX9ea2161+zwBmcHjAwPzrI8M+Fri1uD5m9U3dG6Guq0xA7Dcig9TxWxetHaWM0xAXZGWJ+grJ1XsUqSR4B4j1hLbX7+OK3jNv5zDaoAGB7dDWPe6LpWsRyT25isrknKFOIX9mHVD79Ko39481xOSQWkdjn1yagtp5YJAy5B6YPf616cY2R5PM29din/Zs9hdeTcxNG45we49fpX0f+zPbu9tJcBSALlASR1Xa3T868X1GxnktLS+njItpwUhY8mNh/D/untXuv7OBIs4YVyELM5HqQcUk7sqSsj6JXpS0UVoYhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAEc0mwfrXyN8fdcN5q5iDkq0jOFXnjOBn8q+o/FWqppOk3Nwxwyxtj8q+IfiFq51TX7mUH5UPlgDpxxWc30NKa6nJoPmc+1NmbgEc56mnAnymwAAKiP3QvUE0IpkjfKoPrzWj4b8VSeHLsTbS0TgBh3FZpZSFGfYVSukJiHtTlFSVmEZuLuj0zVfirZ3FsRCX8wjGMVY+H0ragHupQCWJNeP8AIwTXsHwrG7SMr2YiuWrSjThoddGvKrNKR6RbAKn1qxA22QHqKjiX90M9fSlTOa85npxNfEU8ZjkUOjjDKfSsKGW+8GqyzmfUNKaT92yLl7YHsfUVowyFeR1NWRfBVwVznrTjKxTjc0tOvobyETW0yyxnHzKen19DWjDcdWPGP1rkZlgEMgs5pLCaU5aSIDk+46VC+taxp9ngLFqcwPBB8ske9WmnswfMuh3f2oAYDCq9xeKBy1cOPGtzF5YuNJuoy33vLw+2qN34q1S+WQWln9nCtgPMeSPXFXyu17mXPrZI3/EOuR2VpLIXAIU9TXkouJdfmuIrVJTLM2JJzxkeg9BWpcaXdarqqy3V3LcOTwpOEUfSu00fw7b2qAogBxz71akorQhwlN+9sZXhnR00eFIVXMjH5m7mu4sbfoPSqMNmnnhyOnStmyQZGc1i3c2jGxq6dEW9q0NUQfZ41PpzT7azFvBvfgnpUd9J5kGF7DFKSstRc13oeV+BrEQ+OdXuGHzbWVcf3d/WvUDbx3UZV1B+teY6BP8AZPiFqtvyD5XHpguW/rXpdrPkDvSd7hZdDPuPDqKdyDGarro7Dh1GB7V1CsHHUHFJKI8EgYOOtDZJzcmmRRKGVQDXO+OboWPhPVJjwVgYD6niuvuAxbnpXmvxov1t/DP2YHa9zKq/gOTRSXNNImt7sGz56lGZPetDTZFmcQzRlj/CwHOapzRnzTjBHTINdn8OPDbaxrEKyLlVIYk9P84zXsy2PEhuaWuXDXvhPSdMt7Yw3QuvKUN/EfX2r2f4I2A0xdNtJAPtEcMySgHO3kY/OvEviPq4vfFIWykSKCyXYhj/AL3Qk16n+zxbavLqCX1zeeZauWQJjLZHqazg3c2mlyn0UvCj6UtFFbnKFFFFABRRRQAUUUUAFFFFABRRRQAUHpRTJJAiMx6KCTQB5f8AHPXk0nwrdAH94wCD6k5/kK+N9QnaaXJOSTkn1r3f9onxA1w8Gnh8gZnlGf4m4UfgB+teAysS4PtWL1ZvFWiRyHEO3FRz/dyOOOaWRssEH92myn5T6EgVaJYkJwyjqKSVQCVPIyRUYbbgg98frU7gbjnqBkUyehltkNt7V7B8ITu0d8nkSGvIpQSc9Oa9T+Dk+63uoM4KOGx9axxX8M3wj/eHrMK7lAqQwmPmi1ICgEVc4ORXkHsplaCPccA1Y+xq3ViKI1VTxxU3zYOKCrsqy6cpPDEVWeylUn51Iq49yVBycVT+0NLJiMEkVVkPmZVmt5h8qjJp1rozPy/APWtCFDuy/wB6ryDAGBRYOa5yWqRJpN7FJGpKH7xqWbxdDpyLlJJFPUqM4rav7NLuNg69O9cdqGnPYyZA3IT0NabiR0Wm+I7bUCJbeUOp4I7j6iuqsrnKh1PIORXkkLpp1wbhE2ZIzjoa7jRdVDorbuMd6TVtgTO+XVHlTB4FK1wGGO1c4upBfm3cUk+uLGAkSmV27L2FRJthojn9YI0v4hWU0a4j1K3dWP8Atr/9bFdtZXJKjmuJ8VSXV5bLeWcatdWH72NSOTjqPyrW8Pa5Dqunw3sDfJIM4/unuD7iq3VxLex2kVzwPUUrykjcDkH1rLt7oNxuqaS6AGM1DKsLczhVOeDXg3xt1oXGrW2nhs/Z0LsB6t/9YV7PdXiBJJpX2xRKWZj2A618v+J9VfX9fvNQJOJpSVHovQD8q6sHC8ubscWOnaPL3M+2g810DDAJyfpXq2iXMPhnwld6nvSCecFISep47VwmhWK3Jd7giG3gGZJiPuj+pqPxZrj6nGkcAK2cCbYIz1x0yfc13y10POgkldlS1cyBrolpN0mHJ755/wAa+mvgDFHHpsGzgi4Ib2+Q/wCNfLVjOywNEh67c/UV9P8A7PVzG+nSRjBKsJRnr2oW4pbHu1FFFamAUUUUAFFFFABRRRQAUUUUAFFFFABWZ4iu1stHuZWYKApyTWmSACT0FeU/HPxI2maE0UTfMULAA9zwDSbshpXZ8x/EfxA2veIbu6OQHcgKT0A4H6VxsjZOe2MVb1KYyzSu33if1qg/yAA+mayRuxqf6/NRznoPxpYvvO2e1NuWG7A6AYrRGbI88oo6E/1qxdHDKR1AIqALtIHtmprnlC1Aii/Ujsea7D4WaoLDxA1u7YW4XA+orjWzwals7t7C9iuoyQ8bBhSnHmi0OnLlkmfUtnLvUelaaHK1yPhfV4tR06C6jfKyKD9PaupglGASa8Vqzse7F3VyXYS3TirAQ7ec1CkiB+oqxHKCMEipLuZ2oQbcc4rPk1S205NpdR9TWlfs0+ET8TXPat4WjviDOCV74NaQ1epE2zStNVS7AZDkevatWOfIweK80WDUvC0rrbM1xa54RuWX6Vs6d4ydztniAYcEHgircLbDimztHb5SWAIPSsy/s0vFIHGKgTxFaSj7rA1NDrFoT8ysADz9KLFcrOWvrBy7RFOlT6d9pt1WMHK+hrppdPh1IGa2kVieetFroE+SSqjFS7oloqw215chQG2jPY1vx2S2w3dPlx9aW2hW3AAHSrFx80J5ANQ9dxp2MKW4EdxwcetUF0660x5brQyhSdt81k/Cs395D/CadqpaJ2kGSKgsdSYEc8URvErSRraV4ljlcW86TWd0Bkw3C7T+B6GtiG8F1h1kUj1DAismKdLzHnIsi4x8wzUbaJpUUbrHG0CtknynK1V0+hOq6mf8UtYktfDj2FkHae8Pl/IM4X+I/wBPxryCz8OtaxG81Rxa20eCQT87egAqLxH40uoNUvdP0q6kFgjFFaRt7nHU7vTNczPqFxcjE88khOANxzxXp0afJGx5Feqpyub+va9Fexw2dghgtUO4p/ePqfU1TaIfYQc87d35GslMrLn2xWrdfPYwgdf589P1rS1tDG7epWsnYg46tX0V+ztKSZI+d5icZ9xivnKzHzKnfFe8/s/ah5epw2+cMrMD7il1H9k+pIzujU+oFOpkAxCoPYYp9amAUUUUAFFFFABRRRQAUUUUAFFFFAENzIkcZZzhR+tfLfx+8UG41CSzRlJB3N7AcAfnX0T4t1JdPsZZmbARCx/D/wCvXxL451ubWdZup2PDOeM9h0rOb6GlNdTmJXBPPPOarSsTkk9TipJGAyT16VXk6gelJIuTHKP3G48ZOKgY5bJ7mpnI4UHhR+tVi2TVohkykvKCT2qWYfIRmoFPzAdhUsp+UDrxQJFFicEehprc809+WY1EDxzVIk9H+FevvbiSxmc+Xuymex9K9htLwsowcivn3wYD5khHYivX9C1Iuojc/MPXvXl4qNpNo9fCTvBJnW+YwOamilY8dapxS7kBzV6ywTyc1yM6yxGvzcg5qV4xIhGKlRQecYpdoGcU4sGjltUszu3qMlaxJLe3uAY5ol3E/f6EV2V9HlslfyrDvdPRiXjPPXFbRkaU5W0Zkf8ACPXKsWtbjeAOjVTubi7tJBHcQSD/AGlGRW/p949tKEkHynrXQL/Z12pLoFYADpkGtFqdHKmcZY6sbUHy5eo5wa0rbxJcxnckxx6E9a6FvDOj3J3bEySO2KSXwjoy87F57A1L8xOHYp2njC3Y4uQEPqOlN1XxjpkarFFdRtIx4UHmqtz4e0qKRlhjZt3TJ7Uq+DLJYlZYFBHOSOTU2j1OatHl2LMMy31uM4YN2qCHRm5ZCRz0q3Y6dHbyhVGAO1bAeOMYrNszRnWtq0Cndwa5L4n+Kh4c0RraGQC9u1KIB1Re7V1Wt+ILLRbOW9vH2QwjOO7HsBXzb4s8S3HinXLi/myFY4jU/wACdhXRhqPNK72OXFV+WNluzKjySXPU1KPukj6VFDzx6mp0XhD/ALVemeUSoDlT68ite9jP9nAoMYww9eazoQHYAnOOK2mXdp/PABGSfSpZpHYyoBtlVx3z/wDXr1n4I3ot/ESBm5dD+fSvKLZcI2eqndj8ea734Z3QtNdtZs8rMq49QTUPcpbH2npspltUJ64GatVR0aQTWMci8hlBFXq2OcKKKKACiiigAooooAKKKKACiiqmo3q2VlJOewwvuaAPH/j14oaw0qa2hlKyzDHy9lH+JP6V8mXUheUktnmvTvjF4sfV9cu0Mm6KJ9gweuP/AK+a8qdgMseOKxvdm6VkRuwJxUGckt6nNBbhm9eKTOEGepqkSMZvlPvUfVgB06miVskD8aaGwpb1qkS2SKSzHHapHOGAJ6CmQDCMT1oc8Z9qARBuzmoyMClc84pCMGmhHW+CY+WJ/iNeg2uYirqTkVwvg1D5SHHvXewL8grzsQ/ePTwy9xHQ6ZqiyoFJ+at2zuhuAriFDRsHQ9K1NP1LLDJNcjR2JnfQvvHWpQuVOOay9LuxImM/StZGABxzmkUivNBvGcVj3VpIjEp0rpo0DjkYolsI3GfXvVIDhp1A++MMPao4rrBwCduc11V1onmA4UEisifw67MSuVrROxUZuOxAl/jGGORUzXM9wwAfHuKjTw7MnKuTWpY6KyMDIxI9KTmjR1pBptgzSqzjIHY1s3EYMe0DoKmigWFML1qC8lWND7VlKVzFu+rMaZvs7MR1rP1HWoNOt3uLmQKiDJyaqeItfttLge4uZRGi+vevEPGHjS68RTsqlktQcImevua6KFBz9Dlr11BEnjnxxc+Kb7YpKWcZPloP4j6muSUbiRRnuetIvygZ6mvUjFRVkeTKTk7ss2qbnzVqJdyKPRqgtRk5z0X86uwxnYr9B6UwFtspKQADkjg1rlnexlj6bRux696zkixPkg8YPHetizTMjLnPzDg+lRI0iYyYFwVBPzAkV1XgybZfoehXD591Nc28AR+SMxEofzra8LT/AGbUUbcQd3BxnvUyKifbHgm/W/0ZWQ/KD8vt7V0QORmvM/gxqj3OjSRSkZSUrj044/lXpYrVPQ55KzFooopiCiiigAooooAKKKKAEY4FcN8Utfi0bw7cuWx5UZfGerdFH5128pCqWPAHOfSvmX4++NPtF19gt2zHEfNmA9eig/zqZOyKgrs8J1u8ku7pjKSWySc+pNZFw2OPyqxPNvZpH+8TnNZ0kpdixrOKNZMHOSF7Cmu4LH0HFRkkZ9TTHOBjPPetCLiMdx+vFLjLbR0FMDY571NCoxk/5NMklJ2RY9eagZj5fU06V+cenFRbsgikNjSckY7UYyck0i8nFShO1USdz4Tj2pCe2BXd2y5UY6Vx/hiPNug9QK7G1BA29xXlV3qevQWiJmQVAUMbbl4NXVTIqN4jWFzqsaOh6tslCs3512VreK6gg5zXmrhomDr1Fbuk6ztAVzg+9DXVCTPQYZAVGTVyA7uDiuc0/UFlXqOK1Y7r5eSMnpSTL3NcxpjoM03yIz1UVRW6PGTVmOcN1JqmwsOOnwyHIGPak+xxw9BUglA78VDNdbRjPWsmNkchCZJriPGvi2y0W1eW4lChegHVj6Vp+JPEAs4mSP5nx+VfN3j3WJ9X1py8rMqcAZ4rfD0eeWpyYityR0IfE3ii78RXbzSuyxZ+SPPCisLJJxk0/BL7cfdFLs5P4168UkrI8iUm3djUAzk8imH7+ccU9wQg7ZpGxjA64qiSxa5Z2x0xWrCfkhwPlZ9v4Vl2Q3KwxkkEVp25K2iqo5DKQaRReePFwduNpUH+dXIARcFUzuxgH8MioEUI0Jxu3DBz65NWUjcyRbBg7Aee+KhmkTOmJF7PCwG9xkEdyKvaOzQXsQ6lxjp0zVe9h8u8hnUEnkGriQmHZOpPByPbvUSKifSHwYvfssF3CxyyssoPXKkc/rXtUTb1DA5VgCDXzj8F74reRnP7pn8uQdsMP8a+hdJJFqIycmMlc+3b9K0hsZVFqXKKKKszCiiigAooooAKKKKAOe8a62NH0iV1PzlTj/63vXxT8QNYe61a5j8ws0z75DnOTXv/AMbPGjW6TR28g2RKQDnqemfzNfLGpXpnneZ8Bn6D0FZS1ZtBWRRuH59qqu2B7nrT5HGcnoKrs+SS3foKpIlsXOAWP4Cos5OT1oZy1SRpjkjk1RO4ixFiOwNTZC9OAopCQgJzyelQSSEgjtRuGw1n3EmjBGAOtIiljn8qsLGQOaYrkccfNWQnFNjXmp9tAI7rww+bePHTiu4t4wyhh1x1rzzwndboFjPVTXpOlAOg715eIVpHrYeV4j1TbyaVlDDirMsBXkdKYYxjI61ys60U5YRtzUBhKtuUkEVo+XlexpjQUJg0Fhq0ls4DEj3rpbPWkkADMCR3rljAMcihY2i+6SPpVcw0jukvg5BDj86tR36njPWuGt5Lv+Ek/WtKCC9kxukCj2pOSDU6iTWIo1OX6Vl3OtyXOY4Ac9N56CoItK3kMdznuWPFXRZxwJnbuIqHJdBO5yutxGK1k3scsCST1rwHXOdTmYf36+g/GH7nTpSerLXz1qpzeSN/tV34Pqefi9kQRDJLHuSKI+ZMU+FQRnPO/FMBKyH2r0DgEl+boe+KiX/Wc9Mc1IM529yaY/B+hzQIsWDbZAP9rGa2bNVMTREDeEx+RrCgOxx6ZJrZgkCukoPU4P40dRrY1Ei/0ZXfGUbcCPfFX8Z8p1ypjBYY+vT9ao2ZE1qykjOMcjpycVpqVNq7Bu3I789almkSpcx+U4bax6nIH+fWrNnb+daTMCC0WCB6rn/69F1Kfs6u6/KcK2O2f/1VDp862zSeVL8wHCMODWbKR6P4D1NNOuYXZzEjuFI6Akd8/Q19M6Bd/aovPAwJAMj39f5V8e+F9TAuFt51Dq7Ar6KelfSvgHVphaW+G3xOpQqx5QiqgyKiPRqKbHIJFBp1amIUUUUAFFFFABRRRQB8NfFHxRFqF/LZ2/zJC+GkLZ8wjqfzzXmVxOZGPTjqasajdvcykscseTVFkc/cjY/hWcV1NZO2gxiG65AHSkCbuKmisJ5Wy42ip108gEFyPoKszKiwxx8kkmkaU5woq2+nYHUmo2tdo6GnYLlN2ZjzSxQ7zzVhogParEcAVBxigRAkQHapCnapdgzmlK0xkSJzUu2kHXFSYzSA1fDVwIb4Rk4EnA+tesaNJ8ijv614tBI0EqSKeUIIr2Lw9IJ7WGYfddQwrixUep3YWXQ6ZEDryKrzQbD6g1btjkAMOPWp5IAw45rzmejFmWIxSmIEdqtm0IPANH2fGQQakspi3LHg1MlpjnAqwkRQgY61KqH0pNjC1tjkcDj1rXithgZP4Cq1rEV+bFaUEbH6H1qGMei4UKOMUGPjJH0qxs2jHWop8Kh9qpIhnB+PZcWUi47E18/6mv7589Sc17z45y8RB7g8V4XrPF2RXpYTY8/FaldXBiPA6BqZIQW3j+I5psZwjL6H9DTnH7tVPvg13nAN5D7u+KSRQDkntzTmHyZ74zTXbcmPQcUAID9wgZrTtSWjA7kZH4VlphWU54I5A7GtGxfMRz1Rhz7UgRrWdxtLgfxqDmtGynRkdG54JX6YzWFbP5cgXPQlav2krK68cq+0/SpkaRNUnz9KmiQgsnK+vFZKu3nKw4JH5GtiwjUxTKwB+Yr15FY/lvHPIBkbH6H8iKgpl6K7MGJI2KSRuOR3711WmfFHxJoSrPZXSuFySHXINcVdMNxcD5Ttb69qkt3EcbjO5CP50th7ns+kftN6taFBe6ZbzAc5ViuR6V2Ok/tRaFctt1DTLm2/2kIYV8uNgkgHp0pUc46D0rVMxaR9n6f8dfA9+OdU8g+kqEV1Wn+LdB1VA9nq9lMD0AlGfyr4LVsYzmrMNy8RHlSvGfVSRVXJ5Uff0dxDN/q5Y3/3WBp9fCFj4r1rSpBJZ6reREc/LKa3Lr43ePt0Lpr0ixRDaRgDPuaLhyn2nRXz18NP2ip5p4rDxUVeOTCi7UYKn/aHpRTFY+ZysY6KufpQSMUzvS8YosMCaaaM0mTTEFROBUhbFMPPegRCyAkDHJNSleKanMv0FSNQBGFweaXijGadt4oAYE5pcU7bilNIYzv0r0v4b34ubJrRzloG4H+ya82xmuj8Cah9h8Q26u2I5j5Tfj0/Wsq0bxNaMrSPb7aP5RVpkx2ptko4VuOKuTQ/JxivJmj1oMhtly2DyPerpskkAJSqUCsJOvFbNuNy1kzUojS0ZuMinrpiqc5rS2EdKVY93agZUitAhz1q7HEEXOBSbNnaplXjOKVgIivBJqndH5cfjzWkygDOM1m3qlsk8D0ppEs4HxlGH+gUmvC9cUi8dsdckV734ogeWOQY4xj6DvXiviyARXLYHXjiu/DOxxYhXRzkZ3g8clelSfegUjqBUUQ+cAng0+Bvl2k5wOtd5wDgQ0eD1pmMcHnjilZjG6nHB/lSNlXH5UxETDBOPSrNjJk8nGflP9KjlQYJ9ahjZkY8H3oDZm0xyRL0+Xn6irCSHzwRwHAH41VjbfDgAHPIH86dEcpwfu/mKllo6DTp/MZlc4Lgc+4qG4+W8yOFdgCD78VDaTA7SuMmp7kLLGHHD9Se1ZlvYZPEEiXsCGUHscVVt5RIrRsdnbNSzT77VX58sMwI+o4/lVNf3bHJ6cgetFguTvG6oHI6Hacd6YQwJyMetNaTY4Ocq3b0qSTsf4WwDVJkyRIjfJyRT4yCPf0qpE23g1YU5PHNaGRPj0qGeMSxPH6jinZIBFHQ5oAq6TcuFCEkFDg0VWB8nUZVHAY7gKKLAmMPFNzmiiqEJmkPJoooAM0wmiigQ2Fc7nPc8VIwoooAQUZoooGLuo60UUgAVLBI0UqupwyEMPqKKKGNH0T4Xvxq2lWt4eskYLfXvW8w+TAoorx57tHs09kVypBBrWsMsABRRWEjZGgIs9RShBnrxRRSQ2Kyr9abwDyc0UVTBEcsgA4rLuplGSOtFFJMlo5zV0a4gkymDivGPGdhIkplYYDMSPpRRXVRbuc9WK5WcS6mKYAetKcpJnHBP86KK9NHmPccw42nsaXAYHuR0oooEIxyo6c8gVCRtYnnB4oooEWbKcplG6g5FW2PlShx91xRRQUti7akxHjkKc1cjfeWVScg5xRRWbNEV2C/YZk3YO7/APVVHzTMzHuMgiiimiSZB50WAeV5+oqYuMRocg45oopLcb2GuHjfk5zT4pSflziiitVsZPcnU5xnpQ3qORRRQIzLvC36N/eHNFFFUI//2Q=="></div>
+<div>
+<p class="kicker">CREATE · COORDINATE · GROW</p>
+<h1>Nelufar Khan</h1>
+<p><b>Research-led marketing. Thoughtful content. Campaigns built to move audiences to action.</b></p>
+<p>Marketing &amp; growth operator with 5 years of total experience, including 3 years in marketing operations across research, outreach, CRM and content. I coordinate many moving parts, keep the numbers clean, and turn research into conversations and meetings.</p>
+<span class="tag">Email &amp; CRM</span><span class="tag">HubSpot · Mailchimp</span><span class="tag">LinkedIn</span><span class="tag">SEO &amp; blogging</span><span class="tag">Webinars</span><span class="tag">Dashboards &amp; reporting</span>
+<div><a class="btn" href="mailto:nelufark304@gmail.com">Say hello</a><a class="btn alt" href="https://linkedin.com/in/nelufar-khan-81469b179/">LinkedIn</a></div>
+</div></div></header>
+<nav class="top"><div class="wrap">
+<a href="#fit">Why me</a><a href="#about">About</a><a href="#project">Projects</a><a href="#plan">Process</a><a href="#hubspot">HubSpot</a><a href="#events">Events</a><a href="#brand">Brand</a><a href="#genai">GenAI</a><a href="#writing">Writing &amp; SEO</a><a href="#tools">Toolkit</a><a href="#certs">Certifications</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+</div></nav>
+
+
+<main class="wrap">
+
+<section id="fit">
+<h2>Why I fit a Marketing Associate role</h2>
+<p class="mute">The skills a fast-moving marketing team needs, matched to work I've already done.</p>
+<div class="fit">
+<div class="card"><span class="chip">Build Cadence</span><h3>Many threads, all moving</h3><p>At Intellabel I ran 2–3 email campaigns a month while keeping prospect lists, campaign status, response tracking, activity reports, LinkedIn posts and blog drafts up to date.</p></div>
+<div class="card"><span class="chip">Brand Fluency</span><h3>One voice across channels</h3><p>I scheduled LinkedIn posts, drafted website blogs and distributed articles through Medium, so each piece had to sound like the company, wherever it appeared.</p></div>
+<div class="card"><span class="chip">Detail Discipline</span><h3>Clean data, accurate lists</h3><p>I validated 3,000+ records a month at SKIT.ai and enriched 250+ prospect records a month at Intellabel, with Excel, Power BI and HubSpot to keep everything consistent.</p></div>
+<div class="card"><span class="chip">Imagination Over Imitation</span><h3>Messages written for the audience</h3><p>My CCTV campaign worked (10–16% opens, 2–5% replies, 3–5 meetings) because the messaging was built around that industry, not borrowed from a template.</p></div>
+<div class="card"><span class="chip">Ownership</span><h3>Start to finish</h3><p>Research, list building, validation, messaging, sending, follow-ups, CRM logging and reporting. I took campaigns end to end, and I report on what happened.</p></div>
+<div class="card"><span class="chip">GenAI, used with care</span><h3>To polish, not replace</h3><p>I write my own content, then use ChatGPT, Claude and Perplexity to refine clarity, tone and consistency, and I review every change before it is used.</p></div>
+</div>
+</section>
+
+<section id="role">
+<h2>Mapped to the role</h2>
+<div class="fit">
+<div class="card"><span class="chip">Email, newsletters &amp; CRM</span><p>HubSpot Marketing Hub and Email Marketing certified. Hands-on with HubSpot and Mailchimp for lists, segmentation, campaigns, response tracking and follow-ups, which carries straight over to newsletter growth and automations.</p></div>
+<div class="card"><span class="chip">Social &amp; content</span><p>LinkedIn post scheduling, blog drafting, Medium distribution, Canva for visuals, plus Social Media and Content Marketing certifications.</p></div>
+<div class="card"><span class="chip">Website, SEO &amp; AEO</span><p>SEO certified, with blog writing for a live company website, plus a working knowledge of AEO basics so content can be found in search and in AI answers.</p></div>
+<div class="card"><span class="chip">Dashboards &amp; weekly reads</span><p>Excel, Google Sheets, Power BI and basic SQL. I prepared activity reports, research summaries and campaign follow-up reports for internal tracking.</p></div>
+<div class="card"><span class="chip">Coordinating teams</span><p>I worked with sales, marketing, design and project stakeholders on requirements, documentation and updates.</p></div>
+<div class="card"><span class="chip">Events &amp; community</span><p>I've attended webinars and turned them into leads, and I follow up the same week so conversations don't go cold.</p></div>
+<div class="card grow"><span class="chip">Growing</span><p>PR and founder visibility, podcasts and video, YouTube and Reddit, and building dashboards in Notion and LinkedIn Analytics are the areas I'm most excited to build on in this role.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>A little about me</h2>
+<p>I have five years of total experience, three of them in marketing operations, across research and outreach roles, finding the right companies, understanding what they care about, and reaching them with messages that feel relevant rather than random. I like work that's organised, measurable, and moves quickly, and I enjoy keeping many threads going at once without dropping any.</p>
+<p>I'm now building my path in marketing, where research, writing and consistent follow-through all come together.</p>
+<div class="stats">
+<div class="stat"><b>5 yrs</b>total experience</div>
+<div class="stat"><b>3 yrs</b>in marketing operations</div>
+<div class="stat"><b>300+</b>prospects researched monthly</div>
+<div class="stat"><b>2–3</b>email campaigns every month</div>
+<div class="stat"><b>3,000+</b>records validated monthly</div>
+<div class="stat"><b>150+</b>qualified leads a month (SKIT.ai)</div>
+<div class="stat"><b>250+</b>records enriched monthly</div>
+</div>
+</section>
+
+<section id="project">
+<h2>Campaign projects</h2>
+<p class="mute">Industry-focused B2B outreach campaigns, each built on its own researched account list.</p>
+<div class="feature">
+<span class="chip">Top performer</span>
+<h3>1 · CCTV &amp; surveillance outreach</h3>
+<p class="mute">Intellabel · B2B email campaign</p>
+<p>Researched the accounts, found decision-makers, validated contacts, wrote industry-specific messaging, sent, followed up and logged every reply in the CRM.</p>
+<div class="stats"><div class="stat"><b>10–16%</b>open rate</div><div class="stat"><b>2–5%</b>reply rate</div><div class="stat"><b>3–5</b>meetings booked</div></div>
+</div>
+<div class="grid">
+<div class="card"><span class="chip">Project 2</span><h3>Traffic management</h3><p class="mute">Intellabel · email + LinkedIn outreach</p>
+<div class="stats"><div class="stat"><b>5–10%</b>open rate</div><div class="stat"><b>2–3%</b>reply rate</div><div class="stat"><b>1–3</b>meetings</div></div></div>
+</div>
+</div>
+</section>
+
+<section id="automation">
+<h2>Email + LinkedIn outreach sequence</h2>
+<p>I combine email with LinkedIn so a prospect meets the brand in more than one place.</p>
+<div class="grid">
+<div class="card"><span class="chip">Email 1</span><p>Short, relevant intro built around the prospect's industry.</p></div>
+<div class="card"><span class="chip">Email 2</span><p>A follow-up with a different angle or useful insight, then a LinkedIn connection request.</p></div>
+<div class="card"><span class="chip">Email 3</span><p>A final, easy-to-answer nudge, followed by a LinkedIn message.</p></div>
+</div>
+<p class="mute" style="margin-top:12px">Every touch, reply and status is tracked in the CRM, so follow-ups never overlap or get missed.</p>
+</section>
+
+<section id="qualify">
+<h2>How I qualify leads (MQL &amp; SQL)</h2>
+<div class="grid">
+<div class="card"><span class="chip">MQL</span><h3>Light touch in cold outreach</h3><p>Cold outreach tests direct response rather than content consumption, so I don't rely on a long MQL stage. I move quickly to checking for genuine interest.</p></div>
+<div class="card"><span class="chip">SQL</span><h3>Real interest, real fit</h3><p>A prospect replies with genuine interest, agrees to a discovery call or asks for a proposal, and passes checks on problem urgency, budget and authority. Then I hand them to sales with context.</p></div>
+</div>
+</section>
+
+<section id="events">
+<h2>Webinars &amp; technology events</h2>
+<p>I've attended webinars and used event research to find relevant B2B prospects. Event marketing is more than attendance: it's preparation, participation, relationship-building, content capture and consistent follow-up.</p>
+<div class="grid">
+<div class="card"><span class="chip">01 Discover</span><p>Find relevant webinars, conferences, panels and technology communities. Review topics, speakers, sponsors and participating companies.</p></div>
+<div class="card"><span class="chip">02 Prepare</span><p>Map target companies and roles. Prepare a short research tracker and questions linked to the event theme.</p></div>
+<div class="card"><span class="chip">03 Participate</span><p>Attend sessions, capture useful insights, note relevant organisations and engage professionally where appropriate.</p></div>
+<div class="card"><span class="chip">04 Follow through</span><p>Validate contacts, personalise follow-ups, record context in the CRM and track qualified conversations.</p></div>
+</div>
+</section>
+
+<section id="brand">
+<h2>How I think about brand</h2>
+<div class="grid">
+<div class="card"><h3>Voice first</h3><p>Every email, post and reply should sound like the same person. I'd learn a brand's tone deeply, then keep it consistent everywhere.</p></div>
+<div class="card"><h3>Know the audience</h3><p>Research drives my messaging. If I know who I'm talking to and what they care about, the message becomes clearer and stronger.</p></div>
+<div class="card"><h3>Watch and adjust</h3><p>I track what lands (opens, replies, meetings) and change the next version accordingly.</p></div>
+</div>
+<h3 style="margin-top:28px">LinkedIn &amp; Instagram awareness</h3>
+<p class="mute">Platform understanding across LinkedIn and Instagram, with content adapted to audience behaviour and format.</p>
+<div class="grid">
+<div class="card"><span class="chip">LinkedIn · B2B thought leadership</span><h3>Make complex ideas clear, useful and easy to share</h3><ul><li>Write clear, educational LinkedIn posts that explain technical topics to a B2B audience</li><li>Turn key insights from blog articles into short, engaging social posts</li><li>Use hooks, concise points, clear calls to action and relevant hashtags</li><li>Build brand credibility through consistent, informative messaging</li></ul></div>
+<div class="card"><span class="chip">Instagram · visual storytelling</span><h3>Translate the message into a visual-first format</h3><ul><li>Understand feed posts, carousels, reels and stories as different formats</li><li>Keep the written message concise and the layout visually clear</li><li>Use Canva to create clean, on-brand graphics</li><li>Adapt tone and format to the platform, not repost unchanged</li></ul></div>
+</div>
+<p class="note">My approach: consistent brand voice + audience relevance + strong creative + regular publishing + performance review.</p>
+<div class="grid">
+<div class="card"><h3>5 signs to check your AI data pipeline</h3><p class="mute">LinkedIn post · Intellabel</p><p>An educational, checklist-style carousel that helps AI and ML teams recognise warning signs in their data pipeline.</p><p><b>My contribution:</b> writing the post, Canva-based visual design and shaping the message into a concise, swipe-friendly format.</p><a href="https://www.linkedin.com/posts/intellabel_5-signs-to-check-your-ai-data-pipeline-activity-7450067444880273410-VbBt">See the post →</a></div>
+<div class="card"><h3>Solving data operations bottlenecks in AI teams</h3><p class="mute">LinkedIn post · Intellabel</p><p>A thought-leadership post on fragmented AI data workflows that positions the blog as a useful resource for teams scaling AI.</p><p><b>My contribution:</b> developing the social message to communicate the article's key value and encourage readers to read the full guide.</p><a href="https://www.linkedin.com/posts/intellabel_blog-detail-2-activity-7448296784818331648-7GAx">See the post →</a></div>
+</div>
+</section>
+
+<section id="genai">
+<h2>GenAI tools, used to polish the work</h2>
+<p class="mute">I write my own content and use ChatGPT, Claude and Perplexity to refine it, so the final piece is clearer and more consistent.</p>
+<div class="grid">
+<div class="card"><span class="chip">Clarity</span><h3>Sharper, cleaner writing</h3><p>After I write a post, email or article, I use GenAI to tighten sentences, fix grammar and improve readability.</p></div>
+<div class="card"><span class="chip">Tone</span><h3>Consistent brand voice</h3><p>I check that the tone and wording match the brand and suit the platform, whether LinkedIn, Instagram or email.</p></div>
+<div class="card"><span class="chip">Final check</span><h3>Reviewed before it goes out</h3><p>I review every suggestion, keep only what improves the work, and verify facts and numbers against original sources.</p></div>
+</div>
+<p class="note">My approach: I write first, GenAI helps me polish, and I make the final decisions.</p>
+</section>
+
+<section id="outreach">
+<h2>How I run LinkedIn &amp; email outreach</h2>
+<div class="card">
+<ol class="steps">
+<li>Define the ideal customer: industry, size, role.</li>
+<li>Build the list with Sales Navigator, Apollo, Clay and research sources like Crunchbase and G2.</li>
+<li>Validate every contact and enrich the records.</li>
+<li>Write short, relevant messages and send in small, tracked batches.</li>
+<li>Follow up, log responses in HubSpot, and review results weekly.</li>
+</ol>
+<p class="mute">Next on my list: running paid campaigns on LinkedIn Ads. I already hold the Google Ads Search certification and I'm applying the same targeting logic.</p>
+</div>
+</section>
+
+<section id="writing">
+<h2>Content marketing &amp; SEO</h2>
+<p>I write blog content for Intellabel's website and distribute it on Medium and LinkedIn. I'm SEO certified and I apply the basics to every post: a clear, searchable title, a meta description that earns the click, headings that follow what readers are searching for, and one clear next step at the end.</p>
+<div class="grid">
+<div class="card"><h3>The Real Cost of Data Annotation in 2026</h3><p class="mute">Intellabel blog · May 2026 · angle: cost transparency</p><p>A plain-language breakdown of why a cheap per-label quote ends up costing much more once you add QA, rework and tooling.</p><a href="https://www.intellabel.com/real-cost-data-annotation-2026">Read the post →</a></div>
+<div class="card"><h3>The Hidden Compliance Bill in Your AI Pipeline</h3><p class="mute">Intellabel blog · May 2026</p><p>What the EU AI Act means for computer vision teams, and what an audit trail really needs to contain. Angle: regulatory awareness and risk-led messaging for enterprise AI buyers.</p><a href="https://www.intellabel.com/the-hidden-compliance-bill-in-your-ai-pipeline-eu-ai-act-for-vision-teams">Read the post →</a></div>
+</div>
+<p class="note">SEO knowledge: search intent · keyword relevance · clear headings · readable structure · internal linking awareness · meta title and description basics.</p>
+<div class="card" style="margin-top:16px"><span class="chip">AEO basics</span><h3>Writing for answer engines</h3><p>Answer engine optimisation is about making content easy for search and AI assistants to understand and quote. My working knowledge:</p><ul><li>Use question-style headings and give a direct, concise answer first</li><li>Structure content with short paragraphs, lists, tables and FAQs</li><li>Keep brand, product and author details clear and consistent across the site and profiles</li><li>Back claims with credible, specific information</li><li>Keep pages current, and track how they perform in search</li></ul></div>
+</section>
+
+<section id="tools">
+<h2>Toolkit</h2>
+<span class="pill">HubSpot</span><span class="pill">Mailchimp</span><span class="pill">Zoho</span><span class="pill">Apollo.io</span><span class="pill">LinkedIn Sales Navigator</span><span class="pill">Clay</span><span class="pill">Instantly</span><span class="pill">Snov.io</span><span class="pill">LinkedIn Ads: targeting, objectives, lead forms, metrics</span><span class="pill">Google Ads Search</span><span class="pill">ZoomInfo</span><span class="pill">Lusha</span><span class="pill">Excel &amp; Google Sheets</span><span class="pill">Power BI</span><span class="pill">Basic SQL</span><span class="pill">PowerPoint</span><span class="pill">Canva</span><span class="pill">Medium</span><span class="pill">ChatGPT · Claude · Perplexity</span>
+</section>
+
+<section id="certs">
+<h2>Certifications</h2>
+<div class="grid">
+<div class="card">🎯 Google Ads Search</div>
+<div class="card">🧲 HubSpot Marketing Hub Software</div>
+<div class="card">📣 Social Media Marketing</div>
+<div class="card">🔎 SEO</div>
+<div class="card">✉️ Email Marketing</div>
+<div class="card">✍️ Content Marketing Basics</div>
+</div>
+</section>
+
+<section id="journey">
+<h2>My journey</h2>
+<div class="tl">
+<div><b>Marketing Lead Generation Specialist · Intellabel</b><span class="mute">Dec 2025 – Sep 2026</span><ul>
+<li>Built ICP-aligned prospect lists, 300+ a month, from YC, Crunchbase, Bloomberg, G2 and Factiva</li>
+<li>Enriched and validated 250+ records monthly with marketing and competitor analysis</li>
+<li>Coordinated 2–3 email campaigns a month reaching 300+ prospects</li>
+<li>Tracked segmentation, campaign status, responses and follow-ups</li>
+<li>Turned prospect data, company intelligence and campaign performance into strategic reports</li>
+<li>Scheduled LinkedIn posts, drafted website blogs and distributed through Medium</li></ul></div>
+<div><b>HR &amp; Marketing Executive · MMR Global</b><span class="mute">Jul 2025 – Dec 2025</span><ul>
+<li>Supported lead generation with company research, prospect identification and database building</li>
+<li>Assisted with email outreach, follow-ups and tracking of marketing activity</li>
+<li>Sourced candidates through LinkedIn, Indeed and Naukri and coordinated scheduling with stakeholders</li></ul></div>
+<div><b>Marketing Research Coordinator · SKIT.ai</b><span class="mute">Dec 2021 – Jul 2025</span><ul>
+<li>Identified 150+ qualified business leads a month through company and decision-maker research</li>
+<li>Collected, cleaned and validated 3,000+ records monthly</li>
+<li>Shared prospect lists with sales and marketing through HubSpot</li>
+<li>Used qualitative and quantitative methods to produce research summaries</li>
+<li>Worked with design and project stakeholders on specifications and documentation</li></ul></div>
+<div><b>Associate, Content Processing · Netscribes</b><span class="mute">Dec 2020 – Dec 2021</span><ul>
+<li>Processed 1,000+ audio and video files monthly with high accuracy and on-time delivery</li></ul></div>
+</div>
+</section>
+
+<section id="hubspot">
+<h2>HubSpot: data, dashboards &amp; lead stages</h2>
+<p class="mute">HubSpot Marketing Hub certified, and used across my roles to keep prospect data organised and outreach visible.</p>
+<div class="grid">
+<div class="card"><span class="chip">Data management</span><h3>Clean records, clear status</h3><ul><li>Maintain contact and company records with complete, validated details</li><li>Segment lists by industry, role and campaign</li><li>Avoid duplicates and keep fields consistent</li><li>Log emails, replies, notes and follow-ups on each record</li><li>Share prospect lists with sales and marketing teams</li></ul></div>
+<div class="card"><span class="chip">Dashboards</span><h3>Reading the numbers</h3><ul><li>Understand campaign reports: opens, replies and meetings booked</li><li>Track leads by source, campaign and lifecycle stage</li><li>Spot what is working and what needs a change</li><li>Turn the numbers into a clear weekly update</li></ul></div>
+<div class="card"><span class="chip">MQL &amp; SQL</span><h3>Moving leads through stages</h3><ul><li><b>Lead:</b> a validated contact added to a campaign</li><li><b>MQL:</b> shows engagement; kept light in cold outreach</li><li><b>SQL:</b> shows genuine interest, agrees to a call or asks for a proposal, and passes checks on urgency, budget and authority</li><li>Update the stage on the record so sales sees the full context</li></ul></div>
+</div>
+</section>
+
+<section id="plan">
+<h2>Campaign plan: CCTV &amp; surveillance companies</h2>
+<p class="mute">The step-by-step process I follow, from first research to qualified leads.</p>
+<div class="grid">
+<div class="card"><span class="chip">Step 1</span><h3>Research &amp; understand</h3><p>Study the CCTV and surveillance market, then define the buyer persona and the ideal customer profile (ICP) before building anything.</p></div>
+<div class="card"><span class="chip">Step 2</span><h3>Find the prospects</h3><p>Use Apollo to build the list of companies that match the ICP.</p></div>
+<div class="card"><span class="chip">Step 3</span><h3>Find decision-makers</h3><p>Identify the technology leaders at each company, such as the CTO, Chief AI Officer and similar roles.</p></div>
+<div class="card"><span class="chip">Step 4</span><h3>Validate the list</h3><p>Check every person and company on LinkedIn and other web sources. Verify emails and phone numbers through web sources and Snov.io.</p></div>
+<div class="card"><span class="chip">Step 5</span><h3>Email &amp; LinkedIn outreach</h3><p>Run the email campaign with LinkedIn outreach alongside it, then follow up.</p></div>
+<div class="card"><span class="chip">Step 6</span><h3>Qualify the leads</h3><p>Sort responses into MQL and SQL, then hand the qualified leads to sales with context.</p></div>
+</div>
+</section>
+
+<section id="edu">
+<h2>Education &amp; languages</h2>
+<div class="grid"><div class="card"><h3>B.Com (Hons)</h3><p class="mute">University of Calcutta · 2016–2019</p></div>
+<div class="card"><h3>Languages</h3><p>English (fluent) · Hindi (fluent) · Bengali (basic)</p></div></div>
+</section>
+
+<section id="contact">
+<h2>Let's talk</h2>
+<p>Learning mindset. Reliable execution. I'd love to help Pathfinder turn good ideas into consistent, measurable marketing.</p>
+<a class="btn" href="mailto:nelufark304@gmail.com">nelufark304@gmail.com</a>
+<a class="btn alt" href="https://linkedin.com/in/nelufar-khan-81469b179/">LinkedIn profile</a>
+</section>
+</main>
+<footer>© Nelufar Khan</footer>
+<button id="up" aria-label="Back to top">↑</button>
+<script>
+(function(){
+var up=document.getElementById('up');
+up.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+var links=[].slice.call(document.querySelectorAll('nav.top a'));
+function f(){
+ up.classList.toggle('show',window.scrollY>500);
+ var cur=null;
+ links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<120)cur=a});
+ links.forEach(function(a){a.classList.toggle('on',a===cur)});
+}
+window.addEventListener('scroll',f,{passive:true});f();
+})();
+</script>
+</body></html>
